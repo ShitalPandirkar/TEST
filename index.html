@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Whale World | Ocean Blog</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#eef8ff;
+color:#222;
+line-height:1.7;
+}
+
+header{
+height:100vh;
+background:linear-gradient(rgba(0,40,70,.65),rgba(0,50,80,.7)),
+url("https://images.unsplash.com/photo-1568430462989-44163eb1752f?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero{
+max-width:900px;
+animation:fadeIn 2s;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:35px;
+}
+
+button{
+padding:15px 35px;
+font-size:18px;
+border:none;
+border-radius:30px;
+background:#00b4ff;
+color:white;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+background:#0088c7;
+transform:translateY(-3px);
+}
+
+nav{
+position:sticky;
+top:0;
+background:#00334d;
+display:flex;
+justify-content:center;
+padding:15px;
+z-index:999;
+}
+
+nav a{
+color:white;
+margin:0 20px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00cfff;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+padding:70px 0;
+}
+
+.section-title{
+text-align:center;
+font-size:38px;
+margin-bottom:45px;
+color:#003b5c;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+border-radius:18px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.card-content{
+padding:25px;
+}
+
+.card h3{
+margin-bottom:15px;
+color:#004a6e;
+}
+
+.card p{
+margin-bottom:20px;
+}
+
+.readMore{
+background:#00a8ff;
+padding:10px 20px;
+border-radius:30px;
+display:inline-block;
+color:white;
+text-decoration:none;
+}
+
+.readMore:hover{
+background:#007dbf;
+}
+
+.fact-box{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+text-align:center;
+}
+
+.fact{
+font-size:28px;
+color:#005c80;
+font-weight:600;
+margin:25px 0;
+min-height:80px;
+}
+
+footer{
+background:#00263a;
+color:white;
+padding:30px;
+text-align:center;
+margin-top:60px;
+}
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@media(max-width:700px){
+
+.hero h1{
+font-size:42px;
+}
+
+.hero p{
+font-size:17px;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="hero">
+
+<h1>🐋 Whale World</h1>
+
+<p>
+Explore the mysterious giants of the ocean. Learn fascinating facts about
+Blue Whales, Humpback Whales, Orcas, and their incredible underwater lives.
+</p>
+
+<button onclick="document.getElementById('blogs').scrollIntoView()">
+Explore Blog
+</button>
+
+</div>
+
+</header>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#blogs">Blogs</a>
+<a href="#facts">Facts</a>
+
+</nav>
+
+<section id="blogs" class="container">
+
+<h2 class="section-title">
+Latest Whale Stories
+</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1568430462989-44163eb1752f?auto=format&fit=crop&w=900&q=80">
+
+<div class="card-content">
+
+<h3>Blue Whale – The Largest Animal Ever</h3>
+
+<p>
+Blue whales can reach lengths of over 30 meters and weigh more than 180 tons.
+Despite their size, they mainly feed on tiny krill.
+</p>
+
+<a href="#" class="readMore">Read More</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=80">
+
+<div class="card-content">
+
+<h3>Humpback Whale Migration</h3>
+
+<p>
+Every year humpback whales travel thousands of kilometers between feeding
+grounds and warm tropical breeding waters.
+</p>
+
+<a href="#" class="readMore">Read More</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1516117172878-fd2c41f4a759?auto=format&fit=crop&w=900&q=80">
+
+<div class="card-content">
+
+<h3>Orcas: Intelligent Ocean Hunters</h3>
+
+<p>
+Orcas are highly social mammals that hunt together using teamwork,
+communication, and sophisticated strategies.
+</p>
+
+<a href="#" class="readMore">Read More</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="facts" class="container">
+
+<h2 class="section-title">
+Amazing Whale Facts
+</h2>
+
+<div class="fact-box">
+
+<h3>Click below to discover a random whale fact!</h3>
+
+<div id="fact" class="fact">
+Whales are mammals that breathe air through blowholes.
+</div>
+
+<button onclick="randomFact()">
+Show Another Fact
+</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>🐳 Whale World Blog</h2>
+
+<p>
+Made with HTML, CSS & JavaScript
+</p>
+
+</footer>
+
+<script>
+
+const facts=[
+
+"Blue whales are the largest animals to have ever lived on Earth.",
+
+"A whale's heart can weigh more than 180 kg.",
+
+"Humpback whales sing complex songs lasting over 30 minutes.",
+
+"Orcas belong to the dolphin family.",
+
+"Sperm whales can dive deeper than 2,000 meters.",
+
+"Some whale migrations exceed 16,000 km every year.",
+
+"Whales communicate using clicks, whistles and songs.",
+
+"Many whale species can live over 80 years."
+
+];
+
+function randomFact(){
+
+const random=Math.floor(Math.random()*facts.length);
+
+document.getElementById("fact").innerHTML=facts[random];
+
+}
+
+</script>
+
+</body>
+</html>
